@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Profil enam anggota kelompok pembuat PesonaNusantara, mahasiswa UNINDRA.">
+  <title>Tentang Kelompok | PesonaNusantara</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/liquid-glass.css" rel="stylesheet">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+  <header class="nav-shell sticky-top">
+    <div class="container">
+      <nav class="navbar navbar-expand-md glass nav-capsule">
+        <a class="navbar-brand brand" href="index.html">
+          PesonaNusantara
+        </a>
+        <div class="d-flex align-items-center gap-2 order-md-2">
+          <button class="btn btn-saved" type="button" data-bs-toggle="offcanvas" data-bs-target="#favDrawer" aria-controls="favDrawer">
+            <span>Tersimpan</span>
+            <span class="badge rounded-pill fav-count" id="favCount">0</span>
+          </button>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Buka menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse justify-content-center order-md-1" id="mainNav">
+          <ul class="navbar-nav gap-md-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#destinasi">Destinasi</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">Tentang Kelompok</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about-intro reveal">
+      <h1 class="serif hero-title">Tentang kelompok kami</h1>
+      <p class="hero-lead">Kami mahasiswa Universitas Indraprasta PGRI yang membuat PesonaNusantara untuk mata kuliah Pemrograman Web Dasar.</p>
+    </section>
+
+    <section class="section pt-0" aria-label="Anggota kelompok">
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-4 reveal">
+          <article class="glass member-card">
+            <img class="member-photo" src="assets/img/atha.jpeg" alt="Foto Thariq Anugrah" data-avatar="Thariq Anugrah" width="132" height="132">
+            <h2 class="serif">Thariq</h2>
+            <p class="text-soft mb-0">Anggota kelompok</p>
+          </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 reveal">
+          <article class="glass member-card">
+            <img class="member-photo" src="assets/img/adit.jpeg" alt="Foto Adit" data-avatar="Adit" width="132" height="132">
+            <h2 class="serif">Adit</h2>
+            <p class="text-soft mb-0">Anggota kelompok</p>
+          </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 reveal">
+          <article class="glass member-card">
+            <img class="member-photo" src="assets/img/jay.jpeg" alt="Foto Jay" data-avatar="Jay" width="132" height="132">
+            <h2 class="serif">Atha</h2>
+            <p class="text-soft mb-0">Anggota kelompok</p>
+          </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 reveal">
+          <article class="glass member-card">
+            <img class="member-photo" src="assets/img/jeki.jpeg" alt="Foto Jeki" data-avatar="Jeki" width="132" height="132">
+            <h2 class="serif">Jeki</h2>
+            <p class="text-soft mb-0">Anggota kelompok</p>
+          </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 reveal">
+          <article class="glass member-card">
+            <img class="member-photo" src="assets/img/rapi.jpeg" alt="Foto Rapi" data-avatar="Rapi" width="132" height="132">
+            <h2 class="serif">Rapi</h2>
+            <p class="text-soft mb-0">Anggota kelompok</p>
+          </article>
+        </div>
+        <div class="col-sm-6 col-lg-4 reveal">
+          <article class="glass member-card">
+            <img class="member-photo" src="assets/img/rifqi.jpeg" alt="Foto Rifqi" data-avatar="Rifqi" width="132" height="132">
+            <h2 class="serif">Rifqi</h2>
+            <p class="text-soft mb-0">Anggota kelompok</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+  <footer class="container site-footer">
+    <div class="footer-content">
+      <div>
+        <p class="footer-brand mb-1">&copy; 2026 PesonaNusantara</p>
+        <p class="small text-soft mb-0">Pemrograman Web Dasar · Universitas Indraprasta PGRI</p>
+      </div>
+      <p class="footer-note small mb-0">Foto destinasi: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>. Informasi rute dapat berubah; periksa kanal resmi pengelola sebelum berangkat.</p>
+    </div>
+  </footer>
+
+  <div class="offcanvas offcanvas-end drawer" tabindex="-1" id="favDrawer" aria-labelledby="favDrawerTitle">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title serif" id="favDrawerTitle">Destinasi tersimpan</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Tutup"></button>
+    </div>
+    <div class="offcanvas-body" id="favList"></div>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-ghost w-100" id="clearFavs">Kosongkan semua</button>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastArea" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

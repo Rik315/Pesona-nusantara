@@ -1,0 +1,3 @@
+Letakkan foto anggota di folder ini dengan nama persis:
+atha.jpeg, adit.jpeg, jay.jpeg, jeki.jpeg, rapi.jpeg, rifqi.jpeg
+Selama belum ada, halaman menampilkan avatar inisial otomatis.
