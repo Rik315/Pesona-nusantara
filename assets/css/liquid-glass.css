@@ -269,3 +269,9 @@ h3 { font-size: 1.05rem; font-weight: 700; margin-top: 1.4rem; }
 
 .member-card:hover .member-photo { transform: scale(1.02); }
 
+@media (max-width: 575.98px) {
+  .member-photo {
+    max-height: 420px;
+  }
+}
+
