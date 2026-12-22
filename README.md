@@ -67,9 +67,9 @@ Foto anggota dirujuk dari `assets/img/` oleh `about.html`. Jika foto tidak terse
 
 ## Anggota kelompok
 
-1. Thariq Anugrah (Atha)
+1. Atha
 2. Adit
-3. Jay
+3. Thariq
 4. Jeki
 5. Rapi
 6. Rifqi
